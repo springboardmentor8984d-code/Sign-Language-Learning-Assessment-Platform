@@ -1,0 +1,22 @@
+{
+  "test_student_E2E": {
+    "student_id": "test_student_E2E",
+    "total_practice_sessions": 1,
+    "total_attempts": 1,
+    "alphabet_mastery": {
+      "A": 1.0
+    },
+    "consecutive_correct": {
+      "A": 1
+    },
+    "consecutive_incorrect": {
+      "A": 0
+    },
+    "average_confidence": {
+      "A": 0.95
+    },
+    "last_practice_time": {
+      "A": "2026-08-14T13:17:28.211500+00:00"
+    }
+  }
+}
