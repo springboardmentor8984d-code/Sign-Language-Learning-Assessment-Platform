@@ -1,0 +1,4 @@
+Algorithm,Training Time (Seconds),Accuracy,Precision,Recall,F1 Score
+Decision Tree,8.1465,0.9721,0.9722,0.9721,0.972
+Random Forest,57.6234,0.9895,0.9896,0.9895,0.9895
+Support Vector Machine,11.4616,0.9831,0.9836,0.9831,0.9831
