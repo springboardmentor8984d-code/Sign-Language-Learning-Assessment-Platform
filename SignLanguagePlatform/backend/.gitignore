@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+tests/
+SignLanguagePlatform/backend/app/ai_artifacts/best_model.pkl
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.example.kaggle
+
+# Local app data / generated output
+sign_language.db
+generated_reports/
+reference_images/
+asl_reference_images/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
