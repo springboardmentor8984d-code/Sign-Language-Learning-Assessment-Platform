@@ -1,0 +1,6 @@
+{
+  "name": "SLLAP - AI Sign Language Learning & Assessment Platform",
+  "description": "AI-powered Sign Language Learning & Assessment Platform featuring real-time gesture recognition, pose tracking, explainable feedback, weighted scoring, and role-based portals for Learners, Instructors, Accessibility Trainers, and Admins.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

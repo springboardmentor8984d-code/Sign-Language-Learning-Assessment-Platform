@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-card: #f1f5f9;
+    --border-color: #e2e8f0;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+  }
+
+  html.light-mode {
+    --bg-main: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-card: #f1f5f9;
+    --border-color: #e2e8f0;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    color-scheme: light;
+  }
+
+  /* When in light mode, override slate dark card utility classes for high aesthetic cleanliness */
+  html.light-mode .bg-slate-900,
+  html.light-mode .bg-slate-900\/90,
+  html.light-mode .bg-slate-900\/85,
+  html.light-mode .bg-slate-900\/80,
+  html.light-mode .bg-slate-900\/70 {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.07), 0 1px 2px -1px rgb(0 0 0 / 0.07) !important;
+  }
+
+  html.light-mode .bg-slate-950,
+  html.light-mode .bg-slate-950\/60,
+  html.light-mode .bg-slate-950\/80,
+  html.light-mode .bg-slate-950\/40 {
+    background-color: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+  }
+
+  html.light-mode .bg-slate-800,
+  html.light-mode .bg-slate-800\/90,
+  html.light-mode .bg-slate-800\/80,
+  html.light-mode .bg-slate-800\/60 {
+    background-color: #f1f5f9 !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  html.light-mode .border-slate-800,
+  html.light-mode .border-slate-800\/80,
+  html.light-mode .border-slate-800\/60,
+  html.light-mode .border-slate-700,
+  html.light-mode .border-slate-700\/80,
+  html.light-mode .border-slate-700\/60 {
+    border-color: #e2e8f0 !important;
+  }
+
+  html.light-mode .text-white {
+    color: #0f172a !important;
+  }
+
+  html.light-mode .text-slate-100,
+  html.light-mode .text-slate-200,
+  html.light-mode .text-slate-300 {
+    color: #1e293b !important;
+  }
+
+  html.light-mode .text-slate-400 {
+    color: #475569 !important;
+  }
+
+  html.light-mode .text-slate-500 {
+    color: #64748b !important;
+  }
+
+  html.light-mode .hover\:bg-slate-800:hover,
+  html.light-mode .hover\:bg-slate-700:hover,
+  html.light-mode .hover\:bg-slate-700\/80:hover {
+    background-color: #e2e8f0 !important;
+  }
+
+  html.amoled-mode {
+    --bg-main: #000000;
+    --bg-surface: #050505;
+    --bg-card: #0a0a0a;
+    --border-color: #1f2937;
+    --text-main: #ffffff;
+    --text-muted: #9ca3af;
+    color-scheme: dark;
+  }
+
+  body {
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
