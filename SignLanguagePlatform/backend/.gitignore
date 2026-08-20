@@ -3,7 +3,7 @@
 venv/
 env/
 tests/
-SignLanguagePlatform/backend/app/ai_artifacts/best_model.pkl
+Add-Content .gitignore "`nSignLanguagePlatform/backend/app/ai_artifacts/best_model.pkl"
 
 # Python cache / compiled files
 __pycache__/
