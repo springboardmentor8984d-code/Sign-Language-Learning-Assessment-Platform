@@ -1,0 +1,11 @@
+{
+    "student": "Aravinthaa S",
+    "total_attempts": 0,
+    "correct": 0,
+    "incorrect": 0,
+    "accuracy": 0.0,
+    "average_confidence": 0.0,
+    "average_inference_time_ms": 0.0,
+    "alphabet_performance": {},
+    "weak_alphabets": []
+}

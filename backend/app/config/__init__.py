@@ -1,0 +1,5 @@
+SECRET_KEY = "Aravinthaa_SignLanguage_Project_2026_SuperSecretKey_123456"
+
+ALGORITHM = "HS256"
+
+ACCESS_TOKEN_EXPIRE_MINUTES = 60

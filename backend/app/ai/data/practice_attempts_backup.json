@@ -1,0 +1,242 @@
+[
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.24,
+        "inference_time_ms": 125.88429999959772,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:15:43.017355"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.35,
+        "inference_time_ms": 74.30250000106753,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:15:46.619861"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.29,
+        "inference_time_ms": 71.34580000274582,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:15:50.538508"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.23,
+        "inference_time_ms": 84.01690000027884,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:15:53.992509"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "NO HAND DETECTED",
+        "correct": false,
+        "confidence": 0.0,
+        "inference_time_ms": 0.0,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:08.846117"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "NO HAND DETECTED",
+        "correct": false,
+        "confidence": 0.0,
+        "inference_time_ms": 0.0,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:12.303073"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "NO HAND DETECTED",
+        "correct": false,
+        "confidence": 0.0,
+        "inference_time_ms": 0.0,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:16.081403"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.23,
+        "inference_time_ms": 74.94990000122925,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:17.904212"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.13,
+        "inference_time_ms": 71.04089999847929,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:20.254467"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "NO HAND DETECTED",
+        "correct": false,
+        "confidence": 0.0,
+        "inference_time_ms": 0.0,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:27.067574"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.24,
+        "inference_time_ms": 83.8487000000896,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:31.847589"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.26,
+        "inference_time_ms": 62.69569999858504,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:17:41.377626"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "NO HAND DETECTED",
+        "correct": false,
+        "confidence": 0.0,
+        "inference_time_ms": 0.0,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:18:20.352228"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.18,
+        "inference_time_ms": 101.11560000223108,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:18:23.106987"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "NO HAND DETECTED",
+        "correct": false,
+        "confidence": 0.0,
+        "inference_time_ms": 0.0,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:18:32.204842"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.35,
+        "inference_time_ms": 97.22559999863734,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:18:34.181957"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.18,
+        "inference_time_ms": 69.95309999911115,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:18:38.040642"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.3,
+        "inference_time_ms": 75.24320000084117,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:18:41.328283"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "V",
+        "predicted_gesture": "K",
+        "correct": false,
+        "confidence": 0.9,
+        "inference_time_ms": 83.0705999978818,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:19:20.913358"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "V",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.6,
+        "inference_time_ms": 66.10340000042925,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:19:27.295346"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "V",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.45,
+        "inference_time_ms": 102.08080000302289,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:19:34.212914"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.31,
+        "inference_time_ms": 91.3990000008198,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:22:07.534231"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.37,
+        "inference_time_ms": 86.33170000030077,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:22:13.110907"
+    },
+    {
+        "student": "Aravinthaa",
+        "expected_gesture": "A",
+        "predicted_gesture": "UNKNOWN",
+        "correct": false,
+        "confidence": 0.22,
+        "inference_time_ms": 70.10939999963739,
+        "model_version": "1.0.0",
+        "timestamp": "2026-07-19T17:22:17.422941"
+    }
+]
