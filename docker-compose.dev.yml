@@ -1,0 +1,37 @@
+# Sprint 3 / Phase 20: DEVELOPMENT-ONLY PostgreSQL service.
+#
+# This is NOT the production deployment setup (that's a later sprint's
+# job - see docs/database_migration_guide.md for the "existing local
+# PostgreSQL" alternative to this file, which needs no Docker at all).
+#
+# Usage:
+#   docker compose -f docker-compose.dev.yml up -d
+#
+# Then set in your .env:
+#   DATABASE_URL=postgresql+psycopg://signpath:signpath_dev_pw@localhost:5432/signpath_dev
+#
+# Data persists in the `signpath_pgdata` named volume across container
+# restarts - `docker compose -f docker-compose.dev.yml down -v` if you
+# actually want to wipe it.
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: signpath-postgres-dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: signpath
+      POSTGRES_PASSWORD: signpath_dev_pw
+      POSTGRES_DB: signpath_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - signpath_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U signpath -d signpath_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  signpath_pgdata:

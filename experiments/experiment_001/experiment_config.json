@@ -1,0 +1,12 @@
+{
+  "experiment_id": "experiment_001",
+  "dataset_version": "landmarks_v1 (synthetic smoke-test data - REPLACE once real dataset is processed via /preprocess)",
+  "feature_version": "raw_63_features_v1 (unnormalized x,y,z per landmark)",
+  "model_used": "RandomForestClassifier",
+  "parameters": {
+    "n_estimators": 100,
+    "random_state": 42
+  },
+  "date": "2026-07-13",
+  "engineer_name": "Harshvardhan Kumar"
+}

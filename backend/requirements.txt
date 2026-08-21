@@ -1,0 +1,41 @@
+# Tested and verified working together for this project.
+# IMPORTANT: newer mediapipe versions (0.10.18+) removed the classic
+# mp.solutions.hands API used in hand_tracker.py. Keep this pinned
+# version until the code is migrated to the new Tasks API.
+opencv-python>=4.8.0
+mediapipe==0.10.14
+pillow>=10.0.0
+
+# Backend API
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9   # required for the /predict file-upload endpoint
+
+# ML / data
+scikit-learn>=1.4.0
+pandas>=2.0.0
+numpy>=1.26.0
+joblib>=1.3.0
+psutil>=5.9.0
+
+# Report export (Assessment Report Generator bonus formats)
+fpdf2>=2.7.0
+openpyxl>=3.1.0
+PyJWT>=2.7.0
+
+# Auth (Sprint 4): Argon2id password hashing, migrated from Sprint 1-3's
+# PBKDF2 (see app/core/security.py for the transparent upgrade-on-login
+# strategy - existing users are never invalidated).
+passlib[argon2]>=1.7.4
+argon2-cffi>=23.1.0
+
+# Database (Sprint 3)
+sqlalchemy>=2.0.0
+psycopg[binary]>=3.1.0
+alembic>=1.13.0
+pydantic-settings>=2.0.0
+
+# Testing (backend/tests/conftest.py's `client` fixture uses FastAPI's
+# TestClient, which requires httpx - not previously pinned here even
+# though tests already depended on it)
+httpx>=0.27.0
