@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+
+# Local database
+*.db
+*.sqlite3
+
+# Trained model artifacts (large binaries — see README for how to (re)generate)
+*.pkl
+
+# Legacy flat-file storage from the old (pre-database) version
+assessment_history.json
+learner_profile.json
+student_progress.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store

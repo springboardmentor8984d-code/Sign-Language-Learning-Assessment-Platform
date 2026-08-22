@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice — Sign Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen font-sans flex">
+
+    <div id="sidebar-mount"></div>
+
+    <main class="flex-1 p-8">
+        <h1 class="text-2xl font-bold mb-6">🖐️ Live Practice</h1>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl">
+
+            <!-- Lesson context banner: only shown when arriving via a course lesson deep link (practice.html?course_id=&lesson_id=) -->
+            <div id="lesson-banner" class="hidden col-span-full bg-indigo-600/15 border border-indigo-500/30 rounded-xl px-5 py-3 flex items-center justify-between">
+                <div>
+                    <p class="text-xs uppercase tracking-wide text-indigo-400 font-bold">Practicing Lesson</p>
+                    <p id="lesson-banner-title" class="font-bold text-white"></p>
+                </div>
+                <div class="text-right">
+                    <p id="lesson-banner-status" class="text-sm text-indigo-300 font-semibold"></p>
+                    <a href="practice.html" class="text-xs text-slate-400 hover:text-white underline">Exit to free practice</a>
+                </div>
+            </div>
+
+            <!-- LEFT COLUMN: Webcam & Controls -->
+            <div class="bg-slate-800 rounded-xl p-6 shadow-xl border border-slate-700">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-xl font-bold">Live Practice</h2>
+                    <div class="bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-sm font-bold border border-blue-500/30">
+                        Target: <span id="target-letter" class="text-xl">A</span>
+                    </div>
+                </div>
+
+                <div class="relative bg-black rounded-lg overflow-hidden aspect-video border-2 border-slate-600 mb-4 flex items-center justify-center">
+                    <video id="webcam" autoplay playsinline class="w-full h-full object-cover transform -scale-x-100"></video>
+                    <canvas id="landmark-overlay" class="absolute inset-0 w-full h-full transform -scale-x-100 pointer-events-none"></canvas>
+                    <canvas id="canvas" class="hidden"></canvas>
+                </div>
+
+                <button id="capture-btn" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-bold py-3 px-4 rounded-lg shadow-lg transition-all transform hover:scale-[1.02] active:scale-[0.98]">
+                    📸 Capture & Assess
+                </button>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="space-y-6">
+                <div class="bg-slate-800 rounded-xl p-6 shadow-xl border border-slate-700">
+                    <h2 class="text-xl font-bold mb-4 border-b border-slate-600 pb-2">AI Assessment</h2>
+
+                    <div id="result-container" class="hidden">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div id="result-icon" class="text-4xl">✅</div>
+                            <div>
+                                <h3 id="result-title" class="text-2xl font-bold text-emerald-400">Correct!</h3>
+                                <p class="text-slate-300">AI Confidence: <span id="result-confidence" class="font-bold text-white">99.2%</span></p>
+                            </div>
+                        </div>
+                        <div class="bg-slate-900 rounded p-4 border border-slate-700">
+                            <h4 class="text-sm text-slate-400 font-bold mb-2">TUTOR FEEDBACK:</h4>
+                            <ul id="feedback-list" class="list-disc list-inside text-sm text-slate-300 space-y-1"></ul>
+                        </div>
+                    </div>
+
+                    <div id="waiting-state" class="text-center py-8 text-slate-400">
+                        <div class="text-6xl mb-4 opacity-50">🤔</div>
+                        <p>Make a sign and click "Capture" to receive feedback.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 rounded-xl p-6 shadow-xl border border-slate-700">
+                    <h2 class="text-xl font-bold mb-4 border-b border-slate-600 pb-2">Your Profile</h2>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-900 p-4 rounded-lg border border-slate-700 text-center">
+                            <p class="text-slate-400 text-sm">Total Sessions</p>
+                            <p id="stat-sessions" class="text-2xl font-bold text-blue-400">0</p>
+                        </div>
+                        <div class="bg-slate-900 p-4 rounded-lg border border-slate-700 text-center">
+                            <p class="text-slate-400 text-sm">Total Attempts</p>
+                            <p id="stat-attempts" class="text-2xl font-bold text-indigo-400">0</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="shared.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
