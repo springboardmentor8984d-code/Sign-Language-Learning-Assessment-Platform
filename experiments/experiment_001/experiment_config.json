@@ -1,0 +1,11 @@
+{
+    "dataset_version": "1.1",
+    "feature_version": "wrist_normalized_63d",
+    "models_evaluated": [
+        "Random Forest",
+        "Decision Tree",
+        "Support Vector Machine",
+        "K-Nearest Neighbors"
+    ],
+    "date": "2026-07-22 18:23:25"
+}

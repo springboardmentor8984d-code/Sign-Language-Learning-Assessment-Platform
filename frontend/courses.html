@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses — Sign Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen font-sans flex">
+
+    <div id="sidebar-mount"></div>
+
+    <main class="flex-1 p-8">
+
+        <!-- LEARNER VIEW -->
+        <section id="learner-courses" class="hidden space-y-6">
+            <div>
+                <h2 class="text-2xl font-bold">Courses</h2>
+                <p class="text-slate-400 text-sm">Beginner, Intermediate, and Advanced fingerspelling tracks.</p>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+                <h3 class="text-lg font-bold mb-4">My Courses</h3>
+                <div id="my-courses-list" class="space-y-3">
+                    <p class="text-slate-500 text-sm">Loading…</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+                <h3 class="text-lg font-bold mb-4">Browse Courses</h3>
+                <div id="browse-courses-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <p class="text-slate-500 text-sm">Loading…</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSTRUCTOR VIEW -->
+        <section id="instructor-courses" class="hidden space-y-6">
+            <div class="flex justify-between items-center flex-wrap gap-3">
+                <div>
+                    <h2 class="text-2xl font-bold">Manage Courses</h2>
+                    <p class="text-slate-400 text-sm">Create courses, add lessons, and see who's enrolled.</p>
+                </div>
+                <button id="show-create-course-btn" class="bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 px-4 py-2 rounded-lg text-sm font-bold transition-all">+ New Course</button>
+            </div>
+
+            <form id="create-course-form" class="hidden bg-slate-800 rounded-xl p-6 border border-slate-700 space-y-3">
+                <input id="course-title" required placeholder="Course title" class="w-full bg-slate-900 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-blue-500">
+                <textarea id="course-description" placeholder="Description" rows="2" class="w-full bg-slate-900 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-blue-500"></textarea>
+                <select id="course-category" class="w-full bg-slate-900 border border-slate-600 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-blue-500">
+                    <option value="beginner_sign_language">Beginner Sign Language</option>
+                    <option value="intermediate_sign_language">Intermediate Sign Language</option>
+                    <option value="advanced_sign_language">Advanced Sign Language</option>
+                    <option value="everyday_communication">Everyday Communication</option>
+                    <option value="educational_vocabulary">Educational Vocabulary</option>
+                    <option value="professional_communication">Professional Communication</option>
+                </select>
+                <div class="flex gap-2">
+                    <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 px-4 py-2 rounded-lg text-sm font-bold transition-colors">Create Course</button>
+                    <button type="button" id="cancel-create-course-btn" class="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg text-sm font-bold transition-colors">Cancel</button>
+                </div>
+                <p id="create-course-error" class="hidden text-red-400 text-sm"></p>
+            </form>
+
+            <div id="instructor-courses-list" class="space-y-4">
+                <p class="text-slate-500 text-sm">Loading…</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="shared.js"></script>
+    <script src="courses.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment — Sign Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen font-sans flex">
+
+    <div id="sidebar-mount"></div>
+
+    <main class="flex-1 p-8">
+        <h2 class="text-2xl font-bold mb-6">📝 Assessment</h2>
+
+        <!-- STEP 1: pick a course to test on -->
+        <section id="course-picker" class="hidden max-w-2xl space-y-4">
+            <p class="text-slate-400 text-sm mb-4">Choose a course you've practiced at least 50% of to take its test.</p>
+            <div id="eligible-courses-list" class="space-y-3">
+                <p class="text-slate-500 text-sm">Loading…</p>
+            </div>
+        </section>
+
+        <!-- STEP 2: the live test -->
+        <section id="test-session" class="hidden max-w-2xl">
+            <div class="flex justify-between items-center mb-4">
+                <div>
+                    <h3 id="test-course-title" class="font-bold text-lg"></h3>
+                    <p class="text-slate-400 text-sm">Question <span id="question-number">1</span> of <span id="question-total">-</span></p>
+                </div>
+                <div class="bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 text-center">
+                    <p class="text-xs text-slate-400 uppercase">Score so far</p>
+                    <p id="running-score" class="text-xl font-bold text-emerald-400">0/0</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 rounded-full h-2 overflow-hidden mb-6">
+                <div id="test-progress-bar" class="bg-gradient-to-r from-blue-500 to-emerald-500 h-full transition-all" style="width: 0%"></div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+                <div class="text-center mb-4">
+                    <p class="text-slate-400 text-sm mb-1">Sign this letter:</p>
+                    <p id="test-target-letter" class="text-6xl font-bold text-blue-400">A</p>
+                </div>
+
+                <div class="relative bg-black rounded-lg overflow-hidden aspect-video border-2 border-slate-600 mb-4">
+                    <video id="test-webcam" autoplay playsinline class="w-full h-full object-cover transform -scale-x-100"></video>
+                    <canvas id="test-canvas" class="hidden"></canvas>
+                </div>
+
+                <button id="test-capture-btn" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-bold py-3 rounded-lg transition-all">
+                    📸 Capture & Submit Answer
+                </button>
+
+                <div id="test-feedback" class="hidden mt-4 text-center p-3 rounded-lg font-bold"></div>
+            </div>
+        </section>
+
+        <!-- STEP 3: results -->
+        <section id="test-results" class="hidden max-w-2xl">
+            <div id="results-banner" class="rounded-xl p-8 text-center border">
+                <p id="results-icon" class="text-6xl mb-3">🎉</p>
+                <h3 id="results-title" class="text-2xl font-bold mb-2"></h3>
+                <p id="results-score" class="text-4xl font-bold mb-4"></p>
+                <p id="results-detail" class="text-slate-300 mb-6"></p>
+                <div class="flex gap-3 justify-center">
+                    <a href="certificates.html" class="bg-blue-600 hover:bg-blue-700 px-5 py-2.5 rounded-lg font-bold transition-colors">View Certificates</a>
+                    <a href="courses.html" class="bg-slate-700 hover:bg-slate-600 px-5 py-2.5 rounded-lg font-bold transition-colors">Back to Courses</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="shared.js"></script>
+    <script src="assessment.js"></script>
+</body>
+</html>

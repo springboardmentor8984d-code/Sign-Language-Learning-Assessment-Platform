@@ -1,0 +1,28 @@
+{
+    "report_generated_at": "2026-08-19 09:23:50",
+    "total_assessment_attempts": 3,
+    "correct_attempts": 2,
+    "incorrect_attempts": 1,
+    "overall_assessment_score_percent": 66.67,
+    "average_confidence_percent": 74.33,
+    "average_response_time_sec": 0.157,
+    "most_difficult_gestures": [
+        "A",
+        "B"
+    ],
+    "improvement_across_attempts_percent": -50.0,
+    "gesture_performance": [
+        {
+            "expected_gesture": "A",
+            "count": 2,
+            "sum": 1,
+            "accuracy": 50.0
+        },
+        {
+            "expected_gesture": "B",
+            "count": 1,
+            "sum": 1,
+            "accuracy": 100.0
+        }
+    ]
+}

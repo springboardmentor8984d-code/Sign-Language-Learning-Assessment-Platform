@@ -1,0 +1,77 @@
+{
+    "report_generated_at": "2026-07-22 18:46:39",
+    "total_assessment_attempts": 12,
+    "correct_attempts": 8,
+    "incorrect_attempts": 4,
+    "overall_assessment_score_percent": 66.67,
+    "average_confidence_percent": 46.67,
+    "average_response_time_sec": 0.025,
+    "most_difficult_gestures": [
+        "F",
+        "H",
+        "L"
+    ],
+    "improvement_across_attempts_percent": 0.0,
+    "gesture_performance": [
+        {
+            "expected_gesture": "F",
+            "count": 1,
+            "sum": 0,
+            "accuracy": 0.0
+        },
+        {
+            "expected_gesture": "H",
+            "count": 1,
+            "sum": 0,
+            "accuracy": 0.0
+        },
+        {
+            "expected_gesture": "L",
+            "count": 1,
+            "sum": 0,
+            "accuracy": 0.0
+        },
+        {
+            "expected_gesture": "Y",
+            "count": 2,
+            "sum": 1,
+            "accuracy": 50.0
+        },
+        {
+            "expected_gesture": "E",
+            "count": 1,
+            "sum": 1,
+            "accuracy": 100.0
+        },
+        {
+            "expected_gesture": "D",
+            "count": 1,
+            "sum": 1,
+            "accuracy": 100.0
+        },
+        {
+            "expected_gesture": "I",
+            "count": 1,
+            "sum": 1,
+            "accuracy": 100.0
+        },
+        {
+            "expected_gesture": "A",
+            "count": 1,
+            "sum": 1,
+            "accuracy": 100.0
+        },
+        {
+            "expected_gesture": "R",
+            "count": 1,
+            "sum": 1,
+            "accuracy": 100.0
+        },
+        {
+            "expected_gesture": "S",
+            "count": 2,
+            "sum": 2,
+            "accuracy": 100.0
+        }
+    ]
+}

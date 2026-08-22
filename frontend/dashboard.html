@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Sign Tutor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen font-sans flex">
+
+    <div id="sidebar-mount"></div>
+
+    <main id="main-content" class="flex-1 p-8 hidden">
+
+        <!-- LEARNER DASHBOARD -->
+        <section id="learner-dashboard" class="hidden space-y-6">
+            <div>
+                <h2 class="text-2xl font-bold">Your Progress</h2>
+                <p class="text-slate-400 text-sm">Everything you've practiced, all in one place.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Sessions</p>
+                    <p id="l-stat-sessions" class="text-3xl font-bold text-blue-400">0</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Total Attempts</p>
+                    <p id="l-stat-attempts" class="text-3xl font-bold text-blue-400">0</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Letters Practiced</p>
+                    <p id="l-stat-letters" class="text-3xl font-bold text-emerald-400">0</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Overall Accuracy</p>
+                    <p id="l-stat-accuracy" class="text-3xl font-bold text-emerald-400">—</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+                <h3 class="text-lg font-bold mb-4">Where to Focus</h3>
+                <div id="insights-panel" class="space-y-4 text-sm">
+                    <p class="text-slate-500 text-sm">Loading…</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl p-6 border border-slate-700">
+                <h3 class="text-lg font-bold mb-1">Download Your Report</h3>
+                <p class="text-slate-400 text-sm mb-4">Accuracy, confidence, and improvement over time.</p>
+                <div class="flex gap-3">
+                    <button data-format="json" class="report-btn bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg text-sm font-bold transition-colors">JSON</button>
+                    <button data-format="xlsx" class="report-btn bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg text-sm font-bold transition-colors">Excel</button>
+                    <button data-format="pdf" class="report-btn bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg text-sm font-bold transition-colors">PDF</button>
+                </div>
+                <p id="report-error" class="hidden text-red-400 text-sm mt-3"></p>
+            </div>
+        </section>
+
+        <!-- INSTRUCTOR DASHBOARD (read-only overview — management lives on Courses page) -->
+        <section id="instructor-dashboard" class="hidden space-y-6">
+            <div>
+                <h2 class="text-2xl font-bold">Instructor Dashboard</h2>
+                <p class="text-slate-400 text-sm">Overview of your courses. Manage content on the <a href="courses.html" class="text-blue-400 underline">Courses</a> page.</p>
+            </div>
+            <div id="instructor-courses-list" class="space-y-4">
+                <p class="text-slate-500 text-sm">Loading…</p>
+            </div>
+        </section>
+
+        <!-- ACCESSIBILITY TRAINER DASHBOARD -->
+        <section id="trainer-dashboard" class="hidden space-y-6">
+            <div>
+                <h2 class="text-2xl font-bold">Accessibility Trainer Dashboard</h2>
+                <p class="text-slate-400 text-sm">Platform-wide learner engagement — every learner, not one class.</p>
+            </div>
+            <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead class="bg-slate-700/50 text-slate-300 text-left">
+                        <tr>
+                            <th class="p-3">Learner</th>
+                            <th class="p-3">Sessions</th>
+                            <th class="p-3">Attempts</th>
+                            <th class="p-3">Needs Revision</th>
+                        </tr>
+                    </thead>
+                    <tbody id="trainer-learners-table">
+                        <tr><td class="p-3 text-slate-500" colspan="4">Loading…</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ADMIN DASHBOARD -->
+        <section id="admin-dashboard" class="hidden space-y-6">
+            <div>
+                <h2 class="text-2xl font-bold">Admin Dashboard</h2>
+                <p class="text-slate-400 text-sm">Platform-wide totals and user directory.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Total Users</p>
+                    <p id="a-stat-users" class="text-3xl font-bold text-blue-400">0</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Courses</p>
+                    <p id="a-stat-courses" class="text-3xl font-bold text-blue-400">0</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Total Attempts</p>
+                    <p id="a-stat-attempts" class="text-3xl font-bold text-blue-400">0</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl p-4 border border-slate-700">
+                    <p class="text-slate-400 text-xs uppercase font-bold">Users by Role</p>
+                    <p id="a-stat-roles" class="text-xs text-slate-300 leading-relaxed pt-1">—</p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl border border-slate-700 overflow-hidden overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead class="bg-slate-700/50 text-slate-300 text-left">
+                        <tr>
+                            <th class="p-3">Name</th>
+                            <th class="p-3">Email</th>
+                            <th class="p-3">Role</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-users-table">
+                        <tr><td class="p-3 text-slate-500" colspan="3">Loading…</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="shared.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
