@@ -1,0 +1,66 @@
+{
+  "asl": {
+    "splits": {
+      "(root)": {
+        "num_classes": 1,
+        "class_counts": {
+          "asl_alphabet_test": 28
+        }
+      },
+      "asl_alphabet_train": {
+        "num_classes": 29,
+        "class_counts": {
+          "A": 8458,
+          "B": 8309,
+          "C": 8146,
+          "D": 7629,
+          "del": 6836,
+          "E": 7744,
+          "F": 8031,
+          "G": 7844,
+          "H": 7906,
+          "I": 7953,
+          "J": 7503,
+          "K": 7876,
+          "L": 7939,
+          "M": 7900,
+          "N": 7932,
+          "nothing": 3030,
+          "O": 8140,
+          "P": 7601,
+          "Q": 7954,
+          "R": 8021,
+          "S": 8109,
+          "space": 7071,
+          "T": 8054,
+          "U": 8023,
+          "V": 7597,
+          "W": 7787,
+          "X": 8093,
+          "Y": 8178,
+          "Z": 7410
+        }
+      }
+    },
+    "total_images": 223102,
+    "formats": {
+      ".jpg": 30,
+      ".jpeg": 26
+    }
+  },
+  "wlasl": {
+    "video_count": 11980,
+    "formats": {
+      ".mp4": 11980
+    },
+    "json_files": [
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\missing.txt",
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\nslt_100.json",
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\nslt_1000.json",
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\nslt_2000.json",
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\nslt_300.json",
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\wlasl_class_list.txt",
+      "C:\\Users\\Hi\\Desktop\\SignLanguagePlatform\\datasets\\wlasl\\WLASL_v0.3.json"
+    ]
+  }
+}
