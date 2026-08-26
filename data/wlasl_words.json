@@ -1,0 +1,86 @@
+{
+  "accident": {
+    "gloss": "accident",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/accident/reference.mp4",
+    "source_video_id": "00623"
+  },
+  "bed": {
+    "gloss": "bed",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/bed/reference.mp4",
+    "source_video_id": "05629"
+  },
+  "bowling": {
+    "gloss": "bowling",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/bowling/reference.mp4",
+    "source_video_id": "07388"
+  },
+  "computer": {
+    "gloss": "computer",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/computer/reference.mp4",
+    "source_video_id": "12311"
+  },
+  "drink": {
+    "gloss": "drink",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/drink/reference.mp4",
+    "source_video_id": "17710"
+  },
+  "go": {
+    "gloss": "go",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/go/reference.mp4",
+    "source_video_id": "24940"
+  },
+  "help": {
+    "gloss": "help",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/help/reference.mp4",
+    "source_video_id": "27206"
+  },
+  "later": {
+    "gloss": "later",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/later/reference.mp4",
+    "source_video_id": "32320"
+  },
+  "short": {
+    "gloss": "short",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/short/reference.mp4",
+    "source_video_id": "51220"
+  },
+  "thin": {
+    "gloss": "thin",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/thin/reference.mp4",
+    "source_video_id": "57935"
+  },
+  "trade": {
+    "gloss": "trade",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/trade/reference.mp4",
+    "source_video_id": "59204"
+  },
+  "what": {
+    "gloss": "what",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/what/reference.mp4",
+    "source_video_id": "62964"
+  },
+  "who": {
+    "gloss": "who",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/who/reference.mp4",
+    "source_video_id": "63225"
+  },
+  "yes": {
+    "gloss": "yes",
+    "dataset": "WLASL",
+    "reference_video": "/signs/wlasl/yes/reference.mp4",
+    "source_video_id": "64280"
+  }
+}

@@ -1,0 +1,26 @@
+              precision    recall  f1-score   support
+
+    accident       0.67      1.00      0.80         2
+         bed       1.00      0.50      0.67         2
+      before       0.00      0.00      0.00         2
+     bowling       1.00      1.00      1.00         2
+       candy       0.00      0.00      0.00         2
+    computer       0.50      0.50      0.50         2
+        cool       0.00      0.00      0.00         2
+      cousin       0.00      0.00      0.00         2
+       drink       0.33      0.50      0.40         2
+          go       0.50      0.50      0.50         2
+        help       0.33      0.50      0.40         2
+       later       1.00      0.50      0.67         2
+       short       1.00      0.50      0.67         2
+        tall       0.00      0.00      0.00         2
+thanksgiving       0.00      0.00      0.00         2
+        thin       0.33      0.50      0.40         2
+       trade       0.40      1.00      0.57         2
+        what       0.50      0.50      0.50         2
+         who       0.25      0.50      0.33         2
+         yes       1.00      0.50      0.67         2
+
+    accuracy                           0.42        40
+   macro avg       0.44      0.42      0.40        40
+weighted avg       0.44      0.42      0.40        40

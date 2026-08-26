@@ -1,0 +1,819 @@
+{
+  "accuracy": 1.0,
+  "correct": 28,
+  "total": 28,
+  "results": [
+    {
+      "file": "A_test.jpg",
+      "expected": "A",
+      "predicted": "A",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "A",
+          "confidence": 1.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        },
+        {
+          "label": "M",
+          "confidence": 0.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "B_test.jpg",
+      "expected": "B",
+      "predicted": "B",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "B",
+          "confidence": 1.0
+        },
+        {
+          "label": "U",
+          "confidence": 0.0
+        },
+        {
+          "label": "R",
+          "confidence": 0.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "C_test.jpg",
+      "expected": "C",
+      "predicted": "C",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "C",
+          "confidence": 1.0
+        },
+        {
+          "label": "L",
+          "confidence": 0.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        },
+        {
+          "label": "D",
+          "confidence": 0.0
+        },
+        {
+          "label": "T",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "D_test.jpg",
+      "expected": "D",
+      "predicted": "D",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "D",
+          "confidence": 1.0
+        },
+        {
+          "label": "I",
+          "confidence": 0.0
+        },
+        {
+          "label": "F",
+          "confidence": 0.0
+        },
+        {
+          "label": "B",
+          "confidence": 0.0
+        },
+        {
+          "label": "C",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "E_test.jpg",
+      "expected": "E",
+      "predicted": "E",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "E",
+          "confidence": 1.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        },
+        {
+          "label": "M",
+          "confidence": 0.0
+        },
+        {
+          "label": "I",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "F_test.jpg",
+      "expected": "F",
+      "predicted": "F",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "F",
+          "confidence": 1.0
+        },
+        {
+          "label": "Y",
+          "confidence": 0.0
+        },
+        {
+          "label": "O",
+          "confidence": 0.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "G_test.jpg",
+      "expected": "G",
+      "predicted": "G",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "G",
+          "confidence": 1.0
+        },
+        {
+          "label": "H",
+          "confidence": 0.0
+        },
+        {
+          "label": "J",
+          "confidence": 0.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "H_test.jpg",
+      "expected": "H",
+      "predicted": "H",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "H",
+          "confidence": 1.0
+        },
+        {
+          "label": "J",
+          "confidence": 0.0
+        },
+        {
+          "label": "G",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        },
+        {
+          "label": "Z",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "I_test.jpg",
+      "expected": "I",
+      "predicted": "I",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "I",
+          "confidence": 1.0
+        },
+        {
+          "label": "J",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        },
+        {
+          "label": "Z",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "J_test.jpg",
+      "expected": "J",
+      "predicted": "J",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "J",
+          "confidence": 1.0
+        },
+        {
+          "label": "Y",
+          "confidence": 0.0
+        },
+        {
+          "label": "G",
+          "confidence": 0.0
+        },
+        {
+          "label": "I",
+          "confidence": 0.0
+        },
+        {
+          "label": "Q",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "K_test.jpg",
+      "expected": "K",
+      "predicted": "K",
+      "confidence": 0.9998,
+      "correct": true,
+      "top5": [
+        {
+          "label": "K",
+          "confidence": 0.9998
+        },
+        {
+          "label": "V",
+          "confidence": 0.0002
+        },
+        {
+          "label": "W",
+          "confidence": 0.0
+        },
+        {
+          "label": "R",
+          "confidence": 0.0
+        },
+        {
+          "label": "I",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "L_test.jpg",
+      "expected": "L",
+      "predicted": "L",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "L",
+          "confidence": 1.0
+        },
+        {
+          "label": "G",
+          "confidence": 0.0
+        },
+        {
+          "label": "T",
+          "confidence": 0.0
+        },
+        {
+          "label": "D",
+          "confidence": 0.0
+        },
+        {
+          "label": "P",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "M_test.jpg",
+      "expected": "M",
+      "predicted": "M",
+      "confidence": 0.9998,
+      "correct": true,
+      "top5": [
+        {
+          "label": "M",
+          "confidence": 0.9998
+        },
+        {
+          "label": "N",
+          "confidence": 0.0002
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "N_test.jpg",
+      "expected": "N",
+      "predicted": "N",
+      "confidence": 0.9997,
+      "correct": true,
+      "top5": [
+        {
+          "label": "N",
+          "confidence": 0.9997
+        },
+        {
+          "label": "M",
+          "confidence": 0.0003
+        },
+        {
+          "label": "T",
+          "confidence": 0.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        },
+        {
+          "label": "O",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "nothing_test.jpg",
+      "expected": "nothing",
+      "predicted": "nothing",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "nothing",
+          "confidence": 1.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        },
+        {
+          "label": "B",
+          "confidence": 0.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        },
+        {
+          "label": "I",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "O_test.jpg",
+      "expected": "O",
+      "predicted": "O",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "O",
+          "confidence": 1.0
+        },
+        {
+          "label": "C",
+          "confidence": 0.0
+        },
+        {
+          "label": "D",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "P_test.jpg",
+      "expected": "P",
+      "predicted": "P",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "P",
+          "confidence": 1.0
+        },
+        {
+          "label": "G",
+          "confidence": 0.0
+        },
+        {
+          "label": "Q",
+          "confidence": 0.0
+        },
+        {
+          "label": "del",
+          "confidence": 0.0
+        },
+        {
+          "label": "M",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "Q_test.jpg",
+      "expected": "Q",
+      "predicted": "Q",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "Q",
+          "confidence": 1.0
+        },
+        {
+          "label": "P",
+          "confidence": 0.0
+        },
+        {
+          "label": "C",
+          "confidence": 0.0
+        },
+        {
+          "label": "del",
+          "confidence": 0.0
+        },
+        {
+          "label": "Z",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "R_test.jpg",
+      "expected": "R",
+      "predicted": "R",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "R",
+          "confidence": 1.0
+        },
+        {
+          "label": "U",
+          "confidence": 0.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        },
+        {
+          "label": "D",
+          "confidence": 0.0
+        },
+        {
+          "label": "V",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "S_test.jpg",
+      "expected": "S",
+      "predicted": "S",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "S",
+          "confidence": 1.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        },
+        {
+          "label": "N",
+          "confidence": 0.0
+        },
+        {
+          "label": "E",
+          "confidence": 0.0
+        },
+        {
+          "label": "I",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "space_test.jpg",
+      "expected": "space",
+      "predicted": "space",
+      "confidence": 0.9994,
+      "correct": true,
+      "top5": [
+        {
+          "label": "space",
+          "confidence": 0.9994
+        },
+        {
+          "label": "U",
+          "confidence": 0.0006
+        },
+        {
+          "label": "R",
+          "confidence": 0.0
+        },
+        {
+          "label": "O",
+          "confidence": 0.0
+        },
+        {
+          "label": "del",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "T_test.jpg",
+      "expected": "T",
+      "predicted": "T",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "T",
+          "confidence": 1.0
+        },
+        {
+          "label": "L",
+          "confidence": 0.0
+        },
+        {
+          "label": "A",
+          "confidence": 0.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        },
+        {
+          "label": "Y",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "U_test.jpg",
+      "expected": "U",
+      "predicted": "U",
+      "confidence": 0.9985,
+      "correct": true,
+      "top5": [
+        {
+          "label": "U",
+          "confidence": 0.9985
+        },
+        {
+          "label": "R",
+          "confidence": 0.0015
+        },
+        {
+          "label": "B",
+          "confidence": 0.0
+        },
+        {
+          "label": "D",
+          "confidence": 0.0
+        },
+        {
+          "label": "X",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "V_test.jpg",
+      "expected": "V",
+      "predicted": "V",
+      "confidence": 0.9997,
+      "correct": true,
+      "top5": [
+        {
+          "label": "V",
+          "confidence": 0.9997
+        },
+        {
+          "label": "K",
+          "confidence": 0.0002
+        },
+        {
+          "label": "W",
+          "confidence": 0.0001
+        },
+        {
+          "label": "U",
+          "confidence": 0.0
+        },
+        {
+          "label": "R",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "W_test.jpg",
+      "expected": "W",
+      "predicted": "W",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "W",
+          "confidence": 1.0
+        },
+        {
+          "label": "V",
+          "confidence": 0.0
+        },
+        {
+          "label": "K",
+          "confidence": 0.0
+        },
+        {
+          "label": "U",
+          "confidence": 0.0
+        },
+        {
+          "label": "R",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "X_test.jpg",
+      "expected": "X",
+      "predicted": "X",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "X",
+          "confidence": 1.0
+        },
+        {
+          "label": "U",
+          "confidence": 0.0
+        },
+        {
+          "label": "R",
+          "confidence": 0.0
+        },
+        {
+          "label": "S",
+          "confidence": 0.0
+        },
+        {
+          "label": "V",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "Y_test.jpg",
+      "expected": "Y",
+      "predicted": "Y",
+      "confidence": 1.0,
+      "correct": true,
+      "top5": [
+        {
+          "label": "Y",
+          "confidence": 1.0
+        },
+        {
+          "label": "J",
+          "confidence": 0.0
+        },
+        {
+          "label": "Z",
+          "confidence": 0.0
+        },
+        {
+          "label": "space",
+          "confidence": 0.0
+        },
+        {
+          "label": "Q",
+          "confidence": 0.0
+        }
+      ]
+    },
+    {
+      "file": "Z_test.jpg",
+      "expected": "Z",
+      "predicted": "Z",
+      "confidence": 0.998,
+      "correct": true,
+      "top5": [
+        {
+          "label": "Z",
+          "confidence": 0.998
+        },
+        {
+          "label": "I",
+          "confidence": 0.0014
+        },
+        {
+          "label": "R",
+          "confidence": 0.0003
+        },
+        {
+          "label": "X",
+          "confidence": 0.0003
+        },
+        {
+          "label": "U",
+          "confidence": 0.0
+        }
+      ]
+    }
+  ]
+}

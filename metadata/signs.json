@@ -1,0 +1,234 @@
+{
+  "A": {
+    "name": "A",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/A/reference.jpg",
+    "source_file": "A_test.jpg",
+    "source": "test_folder"
+  },
+  "B": {
+    "name": "B",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/B/reference.jpg",
+    "source_file": "B_test.jpg",
+    "source": "test_folder"
+  },
+  "C": {
+    "name": "C",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/C/reference.jpg",
+    "source_file": "C_test.jpg",
+    "source": "test_folder"
+  },
+  "D": {
+    "name": "D",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/D/reference.jpg",
+    "source_file": "D_test.jpg",
+    "source": "test_folder"
+  },
+  "E": {
+    "name": "E",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/E/reference.jpg",
+    "source_file": "E_test.jpg",
+    "source": "test_folder"
+  },
+  "F": {
+    "name": "F",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/F/reference.jpg",
+    "source_file": "F_test.jpg",
+    "source": "test_folder"
+  },
+  "G": {
+    "name": "G",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/G/reference.jpg",
+    "source_file": "G_test.jpg",
+    "source": "test_folder"
+  },
+  "H": {
+    "name": "H",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/H/reference.jpg",
+    "source_file": "H_test.jpg",
+    "source": "test_folder"
+  },
+  "I": {
+    "name": "I",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/I/reference.jpg",
+    "source_file": "I_test.jpg",
+    "source": "test_folder"
+  },
+  "J": {
+    "name": "J",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/J/reference.jpg",
+    "source_file": "J_test.jpg",
+    "source": "test_folder"
+  },
+  "K": {
+    "name": "K",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/K/reference.jpg",
+    "source_file": "K_test.jpg",
+    "source": "test_folder"
+  },
+  "L": {
+    "name": "L",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/L/reference.jpg",
+    "source_file": "L_test.jpg",
+    "source": "test_folder"
+  },
+  "M": {
+    "name": "M",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/M/reference.jpg",
+    "source_file": "M_test.jpg",
+    "source": "test_folder"
+  },
+  "N": {
+    "name": "N",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/N/reference.jpg",
+    "source_file": "N_test.jpg",
+    "source": "test_folder"
+  },
+  "O": {
+    "name": "O",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/O/reference.jpg",
+    "source_file": "O_test.jpg",
+    "source": "test_folder"
+  },
+  "P": {
+    "name": "P",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/P/reference.jpg",
+    "source_file": "P_test.jpg",
+    "source": "test_folder"
+  },
+  "Q": {
+    "name": "Q",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/Q/reference.jpg",
+    "source_file": "Q_test.jpg",
+    "source": "test_folder"
+  },
+  "R": {
+    "name": "R",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/R/reference.jpg",
+    "source_file": "R_test.jpg",
+    "source": "test_folder"
+  },
+  "S": {
+    "name": "S",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/S/reference.jpg",
+    "source_file": "S_test.jpg",
+    "source": "test_folder"
+  },
+  "T": {
+    "name": "T",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/T/reference.jpg",
+    "source_file": "T_test.jpg",
+    "source": "test_folder"
+  },
+  "U": {
+    "name": "U",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/U/reference.jpg",
+    "source_file": "U_test.jpg",
+    "source": "test_folder"
+  },
+  "V": {
+    "name": "V",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/V/reference.jpg",
+    "source_file": "V_test.jpg",
+    "source": "test_folder"
+  },
+  "W": {
+    "name": "W",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/W/reference.jpg",
+    "source_file": "W_test.jpg",
+    "source": "test_folder"
+  },
+  "X": {
+    "name": "X",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/X/reference.jpg",
+    "source_file": "X_test.jpg",
+    "source": "test_folder"
+  },
+  "Y": {
+    "name": "Y",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/Y/reference.jpg",
+    "source_file": "Y_test.jpg",
+    "source": "test_folder"
+  },
+  "Z": {
+    "name": "Z",
+    "dataset": "ASL",
+    "type": "alphabet",
+    "reference_image": "/signs/asl/Z/reference.jpg",
+    "source_file": "Z_test.jpg",
+    "source": "test_folder"
+  },
+  "del": {
+    "name": "del",
+    "dataset": "ASL",
+    "type": "control",
+    "reference_image": "/signs/asl/del/reference.jpg",
+    "source_file": "del (1).jpg",
+    "source": "train_fallback"
+  },
+  "nothing": {
+    "name": "nothing",
+    "dataset": "ASL",
+    "type": "control",
+    "reference_image": "/signs/asl/nothing/reference.jpg",
+    "source_file": "nothing_test.jpg",
+    "source": "test_folder"
+  },
+  "space": {
+    "name": "space",
+    "dataset": "ASL",
+    "type": "control",
+    "reference_image": "/signs/asl/space/reference.jpg",
+    "source_file": "space_test.jpg",
+    "source": "test_folder"
+  }
+}

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+pillow
+sqlalchemy
+bcrypt
+python-jose[cryptography]
+reportlab

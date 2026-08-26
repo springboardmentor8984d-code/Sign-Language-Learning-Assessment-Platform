@@ -1,0 +1,984 @@
+{
+  "test_accuracy": 0.425,
+  "precision_macro": 0.4408333333333333,
+  "recall_macro": 0.425,
+  "f1_macro": 0.4035714285714286,
+  "num_test_samples": 40,
+  "per_class": {
+    "accident": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 2.0
+    },
+    "bed": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "before": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "bowling": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2.0
+    },
+    "candy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "computer": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "cool": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "cousin": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "drink": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "go": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "help": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "later": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "short": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "tall": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "thanksgiving": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "thin": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 2.0
+    },
+    "trade": {
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1-score": 0.5714285714285714,
+      "support": 2.0
+    },
+    "what": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 2.0
+    },
+    "who": {
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1-score": 0.3333333333333333,
+      "support": 2.0
+    },
+    "yes": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "accuracy": 0.425,
+    "macro avg": {
+      "precision": 0.4408333333333333,
+      "recall": 0.425,
+      "f1-score": 0.4035714285714286,
+      "support": 40.0
+    },
+    "weighted avg": {
+      "precision": 0.4408333333333333,
+      "recall": 0.425,
+      "f1-score": 0.4035714285714286,
+      "support": 40.0
+    }
+  },
+  "per_video_results": [
+    {
+      "video_id": "00625",
+      "expected": "accident",
+      "predicted": "accident",
+      "confidence": 0.5939,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "accident",
+          "confidence": 0.5939
+        },
+        {
+          "gloss": "who",
+          "confidence": 0.1326
+        },
+        {
+          "gloss": "cool",
+          "confidence": 0.0526
+        }
+      ]
+    },
+    {
+      "video_id": "65009",
+      "expected": "accident",
+      "predicted": "accident",
+      "confidence": 0.4834,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "accident",
+          "confidence": 0.4834
+        },
+        {
+          "gloss": "later",
+          "confidence": 0.1445
+        },
+        {
+          "gloss": "thanksgiving",
+          "confidence": 0.139
+        }
+      ]
+    },
+    {
+      "video_id": "05636",
+      "expected": "bed",
+      "predicted": "before",
+      "confidence": 0.3199,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "before",
+          "confidence": 0.3199
+        },
+        {
+          "gloss": "tall",
+          "confidence": 0.2233
+        },
+        {
+          "gloss": "computer",
+          "confidence": 0.093
+        }
+      ]
+    },
+    {
+      "video_id": "65162",
+      "expected": "bed",
+      "predicted": "bed",
+      "confidence": 0.6154,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "bed",
+          "confidence": 0.6154
+        },
+        {
+          "gloss": "later",
+          "confidence": 0.2768
+        },
+        {
+          "gloss": "tall",
+          "confidence": 0.0343
+        }
+      ]
+    },
+    {
+      "video_id": "05727",
+      "expected": "before",
+      "predicted": "trade",
+      "confidence": 0.4325,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "trade",
+          "confidence": 0.4325
+        },
+        {
+          "gloss": "accident",
+          "confidence": 0.1776
+        },
+        {
+          "gloss": "computer",
+          "confidence": 0.1212
+        }
+      ]
+    },
+    {
+      "video_id": "05743",
+      "expected": "before",
+      "predicted": "cousin",
+      "confidence": 0.3729,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "cousin",
+          "confidence": 0.3729
+        },
+        {
+          "gloss": "tall",
+          "confidence": 0.2335
+        },
+        {
+          "gloss": "computer",
+          "confidence": 0.1618
+        }
+      ]
+    },
+    {
+      "video_id": "07391",
+      "expected": "bowling",
+      "predicted": "bowling",
+      "confidence": 0.5938,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "bowling",
+          "confidence": 0.5938
+        },
+        {
+          "gloss": "what",
+          "confidence": 0.3083
+        },
+        {
+          "gloss": "short",
+          "confidence": 0.0175
+        }
+      ]
+    },
+    {
+      "video_id": "07399",
+      "expected": "bowling",
+      "predicted": "bowling",
+      "confidence": 0.8652,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "bowling",
+          "confidence": 0.8652
+        },
+        {
+          "gloss": "short",
+          "confidence": 0.0648
+        },
+        {
+          "gloss": "what",
+          "confidence": 0.0417
+        }
+      ]
+    },
+    {
+      "video_id": "08921",
+      "expected": "candy",
+      "predicted": "who",
+      "confidence": 0.4572,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "who",
+          "confidence": 0.4572
+        },
+        {
+          "gloss": "accident",
+          "confidence": 0.1454
+        },
+        {
+          "gloss": "thin",
+          "confidence": 0.1287
+        }
+      ]
+    },
+    {
+      "video_id": "08917",
+      "expected": "candy",
+      "predicted": "who",
+      "confidence": 0.5255,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "who",
+          "confidence": 0.5255
+        },
+        {
+          "gloss": "candy",
+          "confidence": 0.2035
+        },
+        {
+          "gloss": "accident",
+          "confidence": 0.0926
+        }
+      ]
+    },
+    {
+      "video_id": "12338",
+      "expected": "computer",
+      "predicted": "computer",
+      "confidence": 0.3844,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "computer",
+          "confidence": 0.3844
+        },
+        {
+          "gloss": "trade",
+          "confidence": 0.1566
+        },
+        {
+          "gloss": "go",
+          "confidence": 0.1474
+        }
+      ]
+    },
+    {
+      "video_id": "12317",
+      "expected": "computer",
+      "predicted": "tall",
+      "confidence": 0.6928,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "tall",
+          "confidence": 0.6928
+        },
+        {
+          "gloss": "computer",
+          "confidence": 0.0873
+        },
+        {
+          "gloss": "bed",
+          "confidence": 0.0861
+        }
+      ]
+    },
+    {
+      "video_id": "13208",
+      "expected": "cool",
+      "predicted": "drink",
+      "confidence": 0.7125,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "drink",
+          "confidence": 0.7125
+        },
+        {
+          "gloss": "bed",
+          "confidence": 0.0716
+        },
+        {
+          "gloss": "candy",
+          "confidence": 0.0622
+        }
+      ]
+    },
+    {
+      "video_id": "65403",
+      "expected": "cool",
+      "predicted": "candy",
+      "confidence": 0.3681,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "candy",
+          "confidence": 0.3681
+        },
+        {
+          "gloss": "bed",
+          "confidence": 0.3463
+        },
+        {
+          "gloss": "drink",
+          "confidence": 0.1158
+        }
+      ]
+    },
+    {
+      "video_id": "65415",
+      "expected": "cousin",
+      "predicted": "drink",
+      "confidence": 0.4701,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "drink",
+          "confidence": 0.4701
+        },
+        {
+          "gloss": "tall",
+          "confidence": 0.2229
+        },
+        {
+          "gloss": "cousin",
+          "confidence": 0.1621
+        }
+      ]
+    },
+    {
+      "video_id": "13642",
+      "expected": "cousin",
+      "predicted": "tall",
+      "confidence": 0.3581,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "tall",
+          "confidence": 0.3581
+        },
+        {
+          "gloss": "cousin",
+          "confidence": 0.33
+        },
+        {
+          "gloss": "drink",
+          "confidence": 0.1922
+        }
+      ]
+    },
+    {
+      "video_id": "69302",
+      "expected": "drink",
+      "predicted": "drink",
+      "confidence": 0.5153,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "drink",
+          "confidence": 0.5153
+        },
+        {
+          "gloss": "cousin",
+          "confidence": 0.2246
+        },
+        {
+          "gloss": "candy",
+          "confidence": 0.0939
+        }
+      ]
+    },
+    {
+      "video_id": "17723",
+      "expected": "drink",
+      "predicted": "who",
+      "confidence": 0.5163,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "who",
+          "confidence": 0.5163
+        },
+        {
+          "gloss": "candy",
+          "confidence": 0.2131
+        },
+        {
+          "gloss": "drink",
+          "confidence": 0.1086
+        }
+      ]
+    },
+    {
+      "video_id": "24961",
+      "expected": "go",
+      "predicted": "go",
+      "confidence": 0.7848,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "go",
+          "confidence": 0.7848
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.1057
+        },
+        {
+          "gloss": "short",
+          "confidence": 0.0402
+        }
+      ]
+    },
+    {
+      "video_id": "24947",
+      "expected": "go",
+      "predicted": "computer",
+      "confidence": 0.6424,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "computer",
+          "confidence": 0.6424
+        },
+        {
+          "gloss": "later",
+          "confidence": 0.2197
+        },
+        {
+          "gloss": "go",
+          "confidence": 0.035
+        }
+      ]
+    },
+    {
+      "video_id": "65891",
+      "expected": "help",
+      "predicted": "help",
+      "confidence": 0.8297,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "help",
+          "confidence": 0.8297
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.0925
+        },
+        {
+          "gloss": "trade",
+          "confidence": 0.0299
+        }
+      ]
+    },
+    {
+      "video_id": "27216",
+      "expected": "help",
+      "predicted": "trade",
+      "confidence": 0.4404,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "trade",
+          "confidence": 0.4404
+        },
+        {
+          "gloss": "help",
+          "confidence": 0.4078
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.0639
+        }
+      ]
+    },
+    {
+      "video_id": "32337",
+      "expected": "later",
+      "predicted": "later",
+      "confidence": 0.6009,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "later",
+          "confidence": 0.6009
+        },
+        {
+          "gloss": "bed",
+          "confidence": 0.1952
+        },
+        {
+          "gloss": "tall",
+          "confidence": 0.1144
+        }
+      ]
+    },
+    {
+      "video_id": "32325",
+      "expected": "later",
+      "predicted": "cousin",
+      "confidence": 0.3217,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "cousin",
+          "confidence": 0.3217
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.1371
+        },
+        {
+          "gloss": "bed",
+          "confidence": 0.1321
+        }
+      ]
+    },
+    {
+      "video_id": "51223",
+      "expected": "short",
+      "predicted": "short",
+      "confidence": 0.6766,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "short",
+          "confidence": 0.6766
+        },
+        {
+          "gloss": "bowling",
+          "confidence": 0.1934
+        },
+        {
+          "gloss": "what",
+          "confidence": 0.0413
+        }
+      ]
+    },
+    {
+      "video_id": "51235",
+      "expected": "short",
+      "predicted": "help",
+      "confidence": 0.3985,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "help",
+          "confidence": 0.3985
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.3517
+        },
+        {
+          "gloss": "trade",
+          "confidence": 0.0701
+        }
+      ]
+    },
+    {
+      "video_id": "56842",
+      "expected": "tall",
+      "predicted": "thin",
+      "confidence": 0.2704,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "thin",
+          "confidence": 0.2704
+        },
+        {
+          "gloss": "accident",
+          "confidence": 0.2531
+        },
+        {
+          "gloss": "cool",
+          "confidence": 0.1278
+        }
+      ]
+    },
+    {
+      "video_id": "66591",
+      "expected": "tall",
+      "predicted": "trade",
+      "confidence": 0.3802,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "trade",
+          "confidence": 0.3802
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.2216
+        },
+        {
+          "gloss": "help",
+          "confidence": 0.1218
+        }
+      ]
+    },
+    {
+      "video_id": "57638",
+      "expected": "thanksgiving",
+      "predicted": "what",
+      "confidence": 0.3034,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "what",
+          "confidence": 0.3034
+        },
+        {
+          "gloss": "accident",
+          "confidence": 0.2704
+        },
+        {
+          "gloss": "go",
+          "confidence": 0.1249
+        }
+      ]
+    },
+    {
+      "video_id": "57640",
+      "expected": "thanksgiving",
+      "predicted": "thin",
+      "confidence": 0.5038,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "thin",
+          "confidence": 0.5038
+        },
+        {
+          "gloss": "thanksgiving",
+          "confidence": 0.4136
+        },
+        {
+          "gloss": "cool",
+          "confidence": 0.0294
+        }
+      ]
+    },
+    {
+      "video_id": "57934",
+      "expected": "thin",
+      "predicted": "thanksgiving",
+      "confidence": 0.7012,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "thanksgiving",
+          "confidence": 0.7012
+        },
+        {
+          "gloss": "thin",
+          "confidence": 0.1858
+        },
+        {
+          "gloss": "yes",
+          "confidence": 0.0576
+        }
+      ]
+    },
+    {
+      "video_id": "57933",
+      "expected": "thin",
+      "predicted": "thin",
+      "confidence": 0.9376,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "thin",
+          "confidence": 0.9376
+        },
+        {
+          "gloss": "thanksgiving",
+          "confidence": 0.0389
+        },
+        {
+          "gloss": "yes",
+          "confidence": 0.0058
+        }
+      ]
+    },
+    {
+      "video_id": "59215",
+      "expected": "trade",
+      "predicted": "trade",
+      "confidence": 0.6453,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "trade",
+          "confidence": 0.6453
+        },
+        {
+          "gloss": "short",
+          "confidence": 0.0936
+        },
+        {
+          "gloss": "before",
+          "confidence": 0.0923
+        }
+      ]
+    },
+    {
+      "video_id": "59214",
+      "expected": "trade",
+      "predicted": "trade",
+      "confidence": 0.7341,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "trade",
+          "confidence": 0.7341
+        },
+        {
+          "gloss": "help",
+          "confidence": 0.1002
+        },
+        {
+          "gloss": "short",
+          "confidence": 0.0461
+        }
+      ]
+    },
+    {
+      "video_id": "69531",
+      "expected": "what",
+      "predicted": "what",
+      "confidence": 0.6958,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "what",
+          "confidence": 0.6958
+        },
+        {
+          "gloss": "bowling",
+          "confidence": 0.1761
+        },
+        {
+          "gloss": "trade",
+          "confidence": 0.051
+        }
+      ]
+    },
+    {
+      "video_id": "62967",
+      "expected": "what",
+      "predicted": "help",
+      "confidence": 0.5785,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "help",
+          "confidence": 0.5785
+        },
+        {
+          "gloss": "accident",
+          "confidence": 0.1151
+        },
+        {
+          "gloss": "cool",
+          "confidence": 0.1144
+        }
+      ]
+    },
+    {
+      "video_id": "63242",
+      "expected": "who",
+      "predicted": "who",
+      "confidence": 0.3138,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "who",
+          "confidence": 0.3138
+        },
+        {
+          "gloss": "candy",
+          "confidence": 0.2991
+        },
+        {
+          "gloss": "drink",
+          "confidence": 0.0956
+        }
+      ]
+    },
+    {
+      "video_id": "63228",
+      "expected": "who",
+      "predicted": "accident",
+      "confidence": 0.6575,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "accident",
+          "confidence": 0.6575
+        },
+        {
+          "gloss": "who",
+          "confidence": 0.0909
+        },
+        {
+          "gloss": "bed",
+          "confidence": 0.0455
+        }
+      ]
+    },
+    {
+      "video_id": "64292",
+      "expected": "yes",
+      "predicted": "go",
+      "confidence": 0.7124,
+      "correct": false,
+      "top3": [
+        {
+          "gloss": "go",
+          "confidence": 0.7124
+        },
+        {
+          "gloss": "yes",
+          "confidence": 0.129
+        },
+        {
+          "gloss": "short",
+          "confidence": 0.0557
+        }
+      ]
+    },
+    {
+      "video_id": "64284",
+      "expected": "yes",
+      "predicted": "yes",
+      "confidence": 0.8811,
+      "correct": true,
+      "top3": [
+        {
+          "gloss": "yes",
+          "confidence": 0.8811
+        },
+        {
+          "gloss": "cool",
+          "confidence": 0.0274
+        },
+        {
+          "gloss": "thanksgiving",
+          "confidence": 0.0239
+        }
+      ]
+    }
+  ]
+}
