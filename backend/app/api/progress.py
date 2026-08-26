@@ -36,3 +36,26 @@ def get_error_analysis(student_id: str):
 def get_history(student_id: str, limit: int = Query(default=50, ge=1, le=500)):
     """Full (paginated) practice attempt history for one student, most recent first."""
     return _progress_service.get_history(student_id, limit=limit)
+from fastapi import APIRouter, Depends
+from sqlalchemy.orm import Session
+
+from database import get_db
+from services.progress_service import ProgressService
+
+router = APIRouter()
+progress_service = ProgressService()
+
+
+@router.get("/progress/{student_id}")
+def get_progress_overview(student_id: str, db: Session = Depends(get_db)):
+    return progress_service.get_progress_overview(db, student_id)
+
+
+@router.get("/progress/{student_id}/summary/{session_id}")
+def get_session_progress(student_id: str, session_id: str, db: Session = Depends(get_db)):
+    return progress_service.get_session_progress_summary(db, student_id, session_id)
+
+
+@router.get("/progress/{student_id}/alphabet-trends")
+def get_alphabet_trends(student_id: str, db: Session = Depends(get_db)):
+    return progress_service.get_alphabet_trends(db, student_id)

@@ -19,3 +19,9 @@ class PredictionResponse(BaseModel):
     upper_body_visible: bool = False
     partial_hand_visible: bool = False
     hand_centered: bool = False
+from pydantic import BaseModel
+
+class PredictionResponse(BaseModel):
+    prediction: str
+    confidence: float
+    processing_time: float
