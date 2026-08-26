@@ -1,0 +1,61 @@
+{
+  "da656656-62c8-4209-a23c-4e4b121d1581": {
+    "session_id": "da656656-62c8-4209-a23c-4e4b121d1581",
+    "lesson_id": 1,
+    "start_time": 1783918395.3984337,
+    "end_time": 1783918395.3984337,
+    "attempts": 1
+  },
+  "ed173561-4721-4968-9b12-4a1a76bb4b46": {
+    "session_id": "ed173561-4721-4968-9b12-4a1a76bb4b46",
+    "lesson_id": 3,
+    "start_time": 1783918769.7320526,
+    "end_time": 1783918893.5869453,
+    "attempts": 1
+  },
+  "73d0047c-7e2c-4dc5-b2bc-69b4b8392723": {
+    "session_id": "73d0047c-7e2c-4dc5-b2bc-69b4b8392723",
+    "lesson_id": 1,
+    "start_time": 1786698963.3232858,
+    "end_time": null,
+    "attempts": 0
+  },
+  "00ba9b1e-88fa-478d-a61a-d631ba0e7c9f": {
+    "session_id": "00ba9b1e-88fa-478d-a61a-d631ba0e7c9f",
+    "lesson_id": 3,
+    "start_time": 1786699008.5299973,
+    "end_time": null,
+    "attempts": 0
+  },
+  "7deda46f-c567-45c4-9a1b-2c3be1ebef61": {
+    "session_id": "7deda46f-c567-45c4-9a1b-2c3be1ebef61",
+    "lesson_id": 1,
+    "start_time": 1786711927.3794904,
+    "end_time": null,
+    "attempts": 0
+  },
+  "af660994-3f61-4732-b850-ac8b68a061fb": {
+    "session_id": "af660994-3f61-4732-b850-ac8b68a061fb",
+    "student_id": "test_student_E2E",
+    "lesson_id": 1,
+    "current_lesson_id": 2,
+    "current_lesson_started_at": 1786713448.2207272,
+    "auto_next": true,
+    "start_time": 1786713447.7823403,
+    "end_time": 1786713448.2440176,
+    "attempts": 1,
+    "correct_attempts": 1
+  },
+  "3dfc2662-c5b3-4e84-a83d-a114896226ae": {
+    "session_id": "3dfc2662-c5b3-4e84-a83d-a114896226ae",
+    "student_id": "learner_001",
+    "lesson_id": 1,
+    "current_lesson_id": 1,
+    "current_lesson_started_at": 1786713784.4251778,
+    "auto_next": true,
+    "start_time": 1786713784.4251778,
+    "end_time": null,
+    "attempts": 0,
+    "correct_attempts": 0
+  }
+}
